@@ -1,17 +1,14 @@
 # skills
 
-Personal [Claude Code](https://claude.com/claude-code) skills, authored here and
-symlinked into `~/.claude/skills/`.
+Personal skills, authored here and symlinked into `~/.claude/skills/`.
 
-## Layout
+## Skills
 
-Each skill is a directory under `skills/` containing a `SKILL.md`:
-
-```
-skills/
-  explore-repo/
-    SKILL.md
-```
+- [explore-repo](skills/explore-repo) — clone and inspect external repositories in
+  a reusable local cache at `~/.local/share/explore-repo`, without cluttering the
+  active workspace.
+- [prune-docs](skills/prune-docs) — after an implementation, delete the unwanted
+  documentation from the current changes.
 
 ## Installing a skill
 
@@ -23,8 +20,3 @@ ln -s ~/Developer/skills/skills/<skill-name> ~/.claude/skills/<skill-name>
 
 Claude Code discovers skills in `~/.claude/skills/` and follows symlinks, so edits
 made here take effect immediately.
-
-## Skills
-
-- **explore-repo** — clone and inspect external repositories in a reusable local
-  cache at `~/.local/share/explore-repo`, without cluttering the active workspace.
