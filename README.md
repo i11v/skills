@@ -1,6 +1,6 @@
 # skills
 
-Personal skills, authored here and symlinked into `~/.claude/skills/`.
+Personal skills, authored here and symlinked into each agent's skills directory.
 
 ## Skills
 
@@ -12,11 +12,18 @@ Personal skills, authored here and symlinked into `~/.claude/skills/`.
 
 ## Installing a skill
 
-Symlink the skill directory into `~/.claude/skills/`:
+Symlink the skill directory into the agent's skills directory, replacing
+`<path-to-checkout>` with wherever you cloned this repo. Both agents follow
+symlinks, so edits made in the checkout take effect immediately.
+
+Claude Code:
 
 ```bash
-ln -s ~/Developer/skills/skills/<skill-name> ~/.claude/skills/<skill-name>
+ln -s <path-to-checkout>/skills/<skill-name> ~/.claude/skills/<skill-name>
 ```
 
-Claude Code discovers skills in `~/.claude/skills/` and follows symlinks, so edits
-made here take effect immediately.
+Codex:
+
+```bash
+ln -s <path-to-checkout>/skills/<skill-name> ~/.agents/skills/<skill-name>
+```
