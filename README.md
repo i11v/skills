@@ -7,6 +7,8 @@ Personal skills, authored here and symlinked into each agent's skills directory.
 - [explore-repo](skills/explore-repo) — clone and inspect external repositories in
   a reusable local cache at `~/.local/share/explore-repo`, without cluttering the
   active workspace.
+- [fetch-comments](skills/fetch-comments) — fetch the review comments on a pull
+  request and assess each one in a numbered list.
 - [prune-docs](skills/prune-docs) — after an implementation, delete the unwanted
   documentation from the current changes.
 
